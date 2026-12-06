@@ -45,7 +45,7 @@ Healthcare & clinics · Real estate · Solar · Coaching & services · E-commerc
 | Project | What it does |
 |---|---|
 | [Main portfolio](https://shamsi.automationhub.solutions/) | Services, projects, pricing and free strategy call |
-| [CloseBot showcase](https://github.com/adamshamsi/special-octo-spoon) | Live at [shams.ghllabs.com](https://shams.ghllabs.com): workflows and client reviews |
+| [CloseBot showcase](https://github.com/adamshamsi/ghl-automation-portfolio) | Live at [shams.ghllabs.com](https://shams.ghllabs.com): workflows and client reviews |
 | Patient appointment bot | Recognises new vs existing patients and books them into the right calendar |
 | Real-estate agent router | Qualifies the service needed and routes to the right agent's booking |
 | Solar consultation booking | Lead capture + automated follow-up until the call is booked |
